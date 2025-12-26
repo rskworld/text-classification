@@ -1,0 +1,40 @@
+# ================================================================================
+# Text Classification Dataset - Test Data (CSV Format)
+# ================================================================================
+# Project: Text Classification Dataset
+# Author: Molla Samser | Designer & Tester: Rima Khatun
+# Website: https://rskworld.in | Email: help@rskworld.in
+# Copyright (c) 2026 RSK World - All Rights Reserved
+# ================================================================================
+id,text,category,label
+131,"Artificial general intelligence research raises ethical questions about machine consciousness and rights.",Technology,0
+132,"Quantum internet prototype demonstrates secure communication across metropolitan network.",Technology,0
+133,"Biotechnology firm develops personalized medicine platform using genetic sequencing data.",Technology,0
+134,"Edge computing infrastructure deployed for real-time industrial automation applications.",Technology,0
+135,"Neural interface technology enables paralyzed patients to control computer cursor with thoughts.",Technology,0
+136,"Cricket league introduces innovative format to attract younger audience demographic.",Sports,1
+137,"Sailing competition features cutting-edge foiling technology in challenging conditions.",Sports,1
+138,"Wrestling championships showcase international talent from over fifty countries.",Sports,1
+139,"Cycling race concludes with photo finish after grueling mountain stage competition.",Sports,1
+140,"Gymnastics scoring system updated to encourage artistic expression alongside difficulty.",Sports,1
+141,"Budget proposal allocates funding for infrastructure and social programs amid deficit concerns.",Politics,2
+142,"Redistricting process completed following census data analysis and public input sessions.",Politics,2
+143,"International climate summit produces agreement on emissions reduction targets.",Politics,2
+144,"Labor law reforms passed to address gig economy worker classification issues.",Politics,2
+145,"Immigration policy debate intensifies as border security measures are reassessed.",Politics,2
+146,"Independent film earns surprise Oscar nomination challenging studio dominance.",Entertainment,3
+147,"Virtual concert experience attracts millions of viewers in groundbreaking digital event.",Entertainment,3
+148,"Comedy special generates controversy while breaking streaming viewership records.",Entertainment,3
+149,"Fashion week highlights sustainable design trends and ethical manufacturing practices.",Entertainment,3
+150,"Art exhibition featuring AI-generated works sparks debate about creativity and authorship.",Entertainment,3
+151,"Currency markets react to central bank policy divergence between major economies.",Business,4
+152,"Agricultural commodities prices surge amid weather-related supply concerns globally.",Business,4
+153,"Insurance industry adapts products for climate change risk and natural disaster coverage.",Business,4
+154,"Fintech innovation transforms cross-border payment processing with blockchain solutions.",Business,4
+155,"Retail sector experiments with augmented reality shopping experiences in flagship stores.",Business,4
+156,"Ocean acidification study reveals alarming impact on marine shell-forming organisms.",Science,5
+157,"Artificial photosynthesis research achieves efficiency milestone for clean fuel production.",Science,5
+158,"Psychology research challenges long-held assumptions about human decision-making processes.",Science,5
+159,"Satellite data reveals acceleration of global ice loss exceeding model predictions.",Science,5
+160,"Stem cell therapy shows promise for treating degenerative neurological conditions.",Science,5
+

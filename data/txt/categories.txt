@@ -1,0 +1,29 @@
+# ================================================================================
+# Text Classification Dataset - Category Labels
+# ================================================================================
+# Project: Text Classification Dataset
+# Author: Molla Samser | Designer & Tester: Rima Khatun
+# Website: https://rskworld.in | Email: help@rskworld.in
+# Copyright (c) 2026 RSK World - All Rights Reserved
+# ================================================================================
+
+# Category Label Mapping
+# Format: label_id | category_name | description
+
+0 | Technology | Tech news, gadgets, software, AI, innovation, cybersecurity, mobile devices
+1 | Sports | Athletics, competitions, leagues, tournaments, sporting events, athletes
+2 | Politics | Government, policy, elections, international relations, legislation
+3 | Entertainment | Movies, music, TV shows, celebrities, pop culture, streaming, gaming
+4 | Business | Finance, markets, economy, corporate news, stocks, startups, trade
+5 | Science | Research, discoveries, space, health, environment, physics, biology
+
+# Category Statistics (Full Dataset)
+# Category      | Train  | Val   | Test  | Total
+# Technology    | 1260   | 270   | 270   | 1800
+# Sports        | 1120   | 240   | 240   | 1600
+# Politics      | 1050   | 225   | 225   | 1500
+# Entertainment | 1190   | 255   | 255   | 1700
+# Business      | 1155   | 248   | 247   | 1650
+# Science       | 1225   | 262   | 263   | 1750
+# Total         | 7000   | 1500  | 1500  | 10000
+

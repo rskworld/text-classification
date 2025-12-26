@@ -1,0 +1,53 @@
+# ================================================================================
+# Text Classification Dataset - Sample Documents (Plain Text)
+# ================================================================================
+# Project: Text Classification Dataset
+# Author: Molla Samser | Designer & Tester: Rima Khatun
+# Website: https://rskworld.in | Email: help@rskworld.in
+# Copyright (c) 2026 RSK World - All Rights Reserved
+# ================================================================================
+
+--- DOCUMENT 1 ---
+ID: 1
+CATEGORY: Technology
+LABEL: 0
+TEXT:
+Apple unveils revolutionary new iPhone featuring advanced AI capabilities and enhanced camera system that promises to transform mobile photography and computing experience. The new device incorporates cutting-edge neural processing units designed specifically for on-device machine learning tasks.
+
+--- DOCUMENT 2 ---
+ID: 11
+CATEGORY: Sports
+LABEL: 1
+TEXT:
+Manchester United secures Premier League title in dramatic final day showdown against rival Manchester City. The victory marks the club's first league championship in over a decade, sparking celebrations among fans worldwide who gathered to witness the historic moment.
+
+--- DOCUMENT 3 ---
+ID: 21
+CATEGORY: Politics
+LABEL: 2
+TEXT:
+Congress passes historic infrastructure bill with bipartisan support allocating trillions for roads and bridges. The legislation represents the largest investment in American infrastructure in decades and includes provisions for broadband expansion and clean energy projects.
+
+--- DOCUMENT 4 ---
+ID: 31
+CATEGORY: Entertainment
+LABEL: 3
+TEXT:
+Marvel releases trailer for upcoming superhero blockbuster featuring multiple fan-favorite characters. The highly anticipated film promises to conclude a multi-year storyline that has captivated audiences across the globe with interconnected narratives and spectacular visual effects.
+
+--- DOCUMENT 5 ---
+ID: 41
+CATEGORY: Business
+LABEL: 4
+TEXT:
+Stock market reaches all-time high as investors respond positively to economic recovery signals. Major indices posted significant gains across all sectors as optimism grows regarding corporate earnings and consumer spending patterns in the post-pandemic economy.
+
+--- DOCUMENT 6 ---
+ID: 51
+CATEGORY: Science
+LABEL: 5
+TEXT:
+NASA discovers potentially habitable exoplanet within nearby star system using advanced telescope. The rocky world, located within the habitable zone of its star, shows promising atmospheric conditions that could support liquid water on its surface.
+
+--- END OF SAMPLE DOCUMENTS ---
+

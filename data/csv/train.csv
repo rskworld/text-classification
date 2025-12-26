@@ -1,0 +1,264 @@
+# ================================================================================
+# Text Classification Dataset - Training Data (CSV Format) - Extended Version
+# ================================================================================
+# Project: Text Classification Dataset
+# Category: Text Data / NLP
+# 
+# Author: Molla Samser
+# Designer & Tester: Rima Khatun
+# Website: https://rskworld.in
+# Email: help@rskworld.in | support@rskworld.in
+# Phone: +91 93305 39277
+# 
+# Copyright (c) 2026 RSK World - All Rights Reserved
+# Content used for educational purposes only.
+# 
+# Categories:
+# 0 - Technology
+# 1 - Sports
+# 2 - Politics
+# 3 - Entertainment
+# 4 - Business
+# 5 - Science
+# ================================================================================
+id,text,category,label
+1,"Apple unveils revolutionary new iPhone featuring advanced AI capabilities and enhanced camera system that promises to transform mobile photography and computing experience.",Technology,0
+2,"Tesla announces breakthrough in battery technology that could extend electric vehicle range by 50% while reducing charging time significantly.",Technology,0
+3,"Microsoft releases new version of Windows with integrated AI assistant that can help users with daily tasks and improve productivity.",Technology,0
+4,"Google introduces quantum computing breakthrough that could revolutionize drug discovery and climate modeling simulations.",Technology,0
+5,"Amazon Web Services launches new cloud computing services designed for artificial intelligence and machine learning applications.",Technology,0
+6,"SpaceX successfully launches Starship rocket in historic test flight marking major milestone in space exploration technology.",Technology,0
+7,"Meta unveils next-generation virtual reality headset with improved display resolution and tracking capabilities for immersive experiences.",Technology,0
+8,"NVIDIA announces new GPU architecture that delivers unprecedented performance for gaming and professional applications.",Technology,0
+9,"Samsung introduces foldable smartphone with improved durability and enhanced multitasking features for modern users.",Technology,0
+10,"Intel unveils new processor line featuring advanced manufacturing process and improved energy efficiency for laptops.",Technology,0
+11,"Manchester United secures Premier League title in dramatic final day showdown against rival Manchester City.",Sports,1
+12,"LeBron James breaks NBA all-time scoring record in historic game against Oklahoma City Thunder.",Sports,1
+13,"Lionel Messi leads Inter Miami to MLS Cup victory in his first season with the American club.",Sports,1
+14,"Serena Williams announces comeback to professional tennis after two-year absence from the sport.",Sports,1
+15,"Formula One championship decided in thrilling final race as Max Verstappen claims third consecutive title.",Sports,1
+16,"India wins Cricket World Cup in dominant performance against Australia at home stadium in Mumbai.",Sports,1
+17,"USA women's soccer team wins Olympic gold medal in penalty shootout thriller against Germany.",Sports,1
+18,"Roger Federer inducted into Tennis Hall of Fame in emotional ceremony at Wimbledon.",Sports,1
+19,"New York Yankees win World Series in seven-game classic against Los Angeles Dodgers.",Sports,1
+20,"Usain Bolt's world record in 100m sprint finally broken by young American sprinter.",Sports,1
+21,"Congress passes historic infrastructure bill with bipartisan support allocating trillions for roads and bridges.",Politics,2
+22,"Supreme Court delivers landmark ruling on voting rights that could reshape elections nationwide.",Politics,2
+23,"President announces major climate initiative with ambitious targets for carbon neutrality by 2040.",Politics,2
+24,"Senate confirms new Supreme Court justice in closely contested vote along party lines.",Politics,2
+25,"International summit addresses global migration crisis with new framework for refugee assistance.",Politics,2
+26,"State governors form coalition to address housing affordability crisis affecting millions of residents.",Politics,2
+27,"Prime Minister announces major tax reform package aimed at stimulating economic growth.",Politics,2
+28,"European Union reaches agreement on comprehensive digital privacy regulations for member states.",Politics,2
+29,"United Nations Security Council passes resolution addressing humanitarian crisis in conflict zones.",Politics,2
+30,"Parliament debates controversial education reform bill that would change university funding.",Politics,2
+31,"Marvel releases trailer for upcoming superhero blockbuster featuring multiple fan-favorite characters.",Entertainment,3
+32,"Taylor Swift breaks streaming records with new album release that dominates charts worldwide.",Entertainment,3
+33,"Netflix announces new season of popular series that became global phenomenon during pandemic.",Entertainment,3
+34,"Hollywood awards season kicks off with surprising nominations that defy industry expectations.",Entertainment,3
+35,"Iconic rock band announces reunion tour that will span multiple continents over two years.",Entertainment,3
+36,"Streaming platforms engage in bidding war for rights to anticipated fantasy book adaptation.",Entertainment,3
+37,"Grammy Awards ceremony honors diverse range of artists across multiple musical genres.",Entertainment,3
+38,"Broadway reopening marks cultural milestone as theaters welcome audiences at full capacity.",Entertainment,3
+39,"Legendary director announces final film project that will reunite him with longtime collaborators.",Entertainment,3
+40,"Video game adaptation becomes highest-grossing film of the year breaking box office records.",Entertainment,3
+41,"Stock market reaches all-time high as investors respond positively to economic recovery signals.",Business,4
+42,"Federal Reserve announces interest rate decision that will impact borrowing costs for consumers.",Business,4
+43,"Major tech company completes largest acquisition in industry history valued at record billions.",Business,4
+44,"Unemployment rate drops to historic low as job market continues strong recovery trajectory.",Business,4
+45,"Cryptocurrency market experiences volatility as major institutional investors adjust their positions.",Business,4
+46,"Electric vehicle startup announces successful IPO that exceeds analyst expectations significantly.",Business,4
+47,"Retail sales surge during holiday shopping season breaking previous records for online purchases.",Business,4
+48,"Oil prices fluctuate amid global supply concerns and geopolitical tensions affecting markets.",Business,4
+49,"Banking sector reports strong quarterly earnings driven by increased lending activity and fees.",Business,4
+50,"Real estate market shows signs of cooling as mortgage rates climb to multi-year highs.",Business,4
+51,"NASA discovers potentially habitable exoplanet within nearby star system using advanced telescope.",Science,5
+52,"Scientists achieve breakthrough in nuclear fusion research that could lead to clean energy revolution.",Science,5
+53,"New study reveals connection between gut microbiome and mental health offering treatment possibilities.",Science,5
+54,"Researchers develop revolutionary vaccine platform that could protect against multiple disease variants.",Science,5
+55,"Archaeological discovery in Egypt reveals previously unknown pharaonic tomb with remarkable artifacts.",Science,5
+56,"Climate scientists warn of accelerating ice sheet melting that could raise sea levels significantly.",Science,5
+57,"Astronomers detect mysterious radio signals from distant galaxy sparking scientific investigation.",Science,5
+58,"Geneticists successfully edit disease-causing mutation in human embryos using CRISPR technology.",Science,5
+59,"Paleontologists discover new dinosaur species that challenges existing theories about evolution.",Science,5
+60,"Marine biologists document previously unknown deep-sea ecosystem teeming with unique life forms.",Science,5
+61,"Cybersecurity experts warn of new ransomware threat targeting critical infrastructure systems worldwide.",Technology,0
+62,"Artificial intelligence startup raises record funding round to develop next-generation language models.",Technology,0
+63,"Major smartphone manufacturer announces sustainable production initiative using recycled materials exclusively.",Technology,0
+64,"Cloud computing adoption accelerates as businesses embrace remote work technologies permanently.",Technology,0
+65,"Social media platform introduces new features designed to combat misinformation and fake accounts.",Technology,0
+66,"Olympic Committee announces host city for upcoming Summer Games after competitive bidding process.",Sports,1
+67,"Professional athletes launch union initiative to address compensation and working condition concerns.",Sports,1
+68,"Historic rivalry match draws record television audience as teams compete for conference championship.",Sports,1
+69,"Young tennis prodigy wins first Grand Slam title becoming youngest champion in tournament history.",Sports,1
+70,"National team qualifies for World Cup with dramatic last-minute goal in qualifying match.",Sports,1
+71,"Healthcare reform legislation advances through committee with amendments addressing prescription drug costs.",Politics,2
+72,"Local elections see record turnout as voters weigh in on school board and municipal races.",Politics,2
+73,"International trade agreement signed between major economies following years of negotiations.",Politics,2
+74,"Campaign finance reform gains momentum as grassroots movement pressures elected officials.",Politics,2
+75,"Environmental regulations tightened as government responds to public demand for climate action.",Politics,2
+76,"Film festival premieres controversial documentary that has sparked intense public debate.",Entertainment,3
+77,"Music streaming service launches exclusive content deal with popular artist worth millions.",Entertainment,3
+78,"Television network announces ambitious programming slate featuring diverse voices and stories.",Entertainment,3
+79,"Celebrity couple announces engagement breaking internet with romantic announcement photos.",Entertainment,3
+80,"Classic film receives modern remake that divides critics but succeeds at box office.",Entertainment,3
+81,"Inflation data exceeds expectations prompting concerns about central bank policy response.",Business,4
+82,"Supply chain disruptions continue affecting multiple industries and consumer product availability.",Business,4
+83,"Startup ecosystem thrives as venture capital investments reach unprecedented levels globally.",Business,4
+84,"Labor market transformation accelerates with growth in gig economy and remote positions.",Business,4
+85,"Corporate earnings season delivers mixed results across different sectors of the economy.",Business,4
+86,"Space telescope captures stunning images of distant galaxies providing new cosmological insights.",Science,5
+87,"Medical researchers announce promising results from clinical trials of new cancer treatment.",Science,5
+88,"Environmental study documents rapid biodiversity loss in tropical rainforest ecosystems.",Science,5
+89,"Quantum computing researchers demonstrate error correction technique essential for practical applications.",Science,5
+90,"Neuroscientists map previously unknown brain networks involved in memory formation and recall.",Science,5
+91,"5G network expansion reaches rural areas bringing high-speed connectivity to underserved communities.",Technology,0
+92,"Autonomous vehicle technology advances with successful long-distance test drives in various conditions.",Technology,0
+93,"Blockchain technology adoption grows in financial services sector for secure transaction processing.",Technology,0
+94,"Robotics company unveils humanoid robot capable of performing complex manufacturing tasks efficiently.",Technology,0
+95,"Privacy-focused browser gains market share as users become more conscious of data protection.",Technology,0
+96,"Basketball league implements new rules designed to improve game pace and fan experience.",Sports,1
+97,"Extreme sports event draws international competitors for unprecedented athletic challenges.",Sports,1
+98,"Youth sports participation increases as communities invest in accessible athletic facilities.",Sports,1
+99,"Legendary coach retires after decades of success leaving lasting impact on the sport.",Sports,1
+100,"Esports tournament prize pool reaches record amount reflecting growing industry legitimacy.",Sports,1
+101,"OpenAI releases GPT-5 with unprecedented reasoning capabilities surpassing human benchmarks in multiple domains.",Technology,0
+102,"Apple Vision Pro revolutionizes spatial computing with holographic displays and gesture recognition.",Technology,0
+103,"Neuralink receives FDA approval for human trials of brain-computer interface implants.",Technology,0
+104,"Boston Dynamics robot achieves parkour mastery demonstrating advanced locomotion and balance algorithms.",Technology,0
+105,"Solid-state battery breakthrough promises electric vehicles with 1000-mile range and 10-minute charging.",Technology,0
+106,"DeepMind AI solves 50-year-old protein folding problem accelerating drug discovery significantly.",Technology,0
+107,"Starlink provides high-speed internet to remote villages in developing countries for first time.",Technology,0
+108,"Quantum supremacy achieved as computer solves problem impossible for classical supercomputers.",Technology,0
+109,"Augmented reality contact lenses debut at CES showcasing wearable display technology future.",Technology,0
+110,"Self-healing materials developed for electronics could extend device lifespan dramatically.",Technology,0
+111,"Cristiano Ronaldo scores 900th career goal cementing legacy as greatest goalscorer in history.",Sports,1
+112,"Simone Biles returns to gymnastics winning unprecedented fifth all-around world championship title.",Sports,1
+113,"Chicago Bears relocate to new state-of-the-art stadium ending century at Soldier Field.",Sports,1
+114,"Patrick Mahomes leads Chiefs to third consecutive Super Bowl victory with comeback performance.",Sports,1
+115,"Shohei Ohtani signs record-breaking contract becoming highest-paid athlete in sports history.",Sports,1
+116,"Tiger Woods makes emotional return to competitive golf following serious car accident recovery.",Sports,1
+117,"Women's World Cup final draws largest global television audience for any sporting event.",Sports,1
+118,"NBA expansion adds teams in Seattle and Las Vegas growing league to 32 franchises.",Sports,1
+119,"Tour de France introduces mixed-gender stages in historic move toward equality in cycling.",Sports,1
+120,"Michael Phelps record of 23 Olympic gold medals finally surpassed by swimming phenomenon.",Sports,1
+121,"Landmark climate legislation passed requiring net-zero emissions from all industries by 2035.",Politics,2
+122,"Constitutional amendment ratified expanding voting rights and election security measures nationwide.",Politics,2
+123,"Historic peace agreement signed ending decades-long conflict in Middle East region.",Politics,2
+124,"Universal basic income pilot program launches in major cities showing promising early results.",Politics,2
+125,"Immigration reform bill provides pathway to citizenship for millions of undocumented residents.",Politics,2
+126,"Ranked choice voting adopted by fifteen additional states following successful implementations.",Politics,2
+127,"Supreme Court rules on artificial intelligence rights establishing precedent for technology regulation.",Politics,2
+128,"International cybersecurity treaty signed by 50 nations addressing state-sponsored hacking threats.",Politics,2
+129,"Medicare expansion covers dental and vision care for seniors after years of advocacy.",Politics,2
+130,"Campaign contribution limits tightened following corruption scandal involving multiple legislators.",Politics,2
+131,"Beyoncé announces surprise album release with accompanying film breaking all streaming records.",Entertainment,3
+132,"Game of Thrones prequel series debuts to record viewership surpassing original show premiere.",Entertainment,3
+133,"Disney Plus reaches 300 million subscribers overtaking Netflix as leading streaming platform.",Entertainment,3
+134,"Avatar 3 becomes highest-grossing film ever with innovative underwater filming technology.",Entertainment,3
+135,"BTS completes world tour grossing over one billion dollars in ticket sales alone.",Entertainment,3
+136,"Oscars introduce new category for Best Streaming Film acknowledging industry transformation.",Entertainment,3
+137,"Virtual reality concert experience allows fans worldwide to attend shows from their homes.",Entertainment,3
+138,"Last of Us adaptation wins Emmy for Best Drama continuing video game adaptation success.",Entertainment,3
+139,"Kendrick Lamar's surprise album addresses social issues becoming most discussed music release.",Entertainment,3
+140,"Broadway introduces dynamic pricing making theater more accessible while maintaining production quality.",Entertainment,3
+141,"Bitcoin reaches $150,000 as institutional adoption accelerates and spot ETFs gain traction.",Business,4
+142,"Amazon acquires major healthcare provider in $50 billion deal disrupting medical industry.",Business,4
+143,"Four-day work week becomes standard as major corporations report increased productivity metrics.",Business,4
+144,"Global minimum corporate tax rate implemented reducing tax haven exploitation significantly.",Business,4
+145,"Electric vehicle sales surpass gasoline cars for first time marking industry transformation.",Business,4
+146,"Remote work revolution leads to commercial real estate crash in major metropolitan areas.",Business,4
+147,"Artificial intelligence replaces 40% of customer service jobs prompting workforce retraining initiatives.",Business,4
+148,"Sustainable investing surpasses traditional funds as ESG becomes primary investment consideration.",Business,4
+149,"Housing market stabilizes as new construction meets demand reducing prices in major cities.",Business,4
+150,"Global supply chain restructuring brings manufacturing back to domestic facilities creating jobs.",Business,4
+151,"CRISPR gene therapy cures sickle cell disease in landmark clinical trial results.",Science,5
+152,"Mars sample return mission brings first extraterrestrial soil to Earth for analysis.",Science,5
+153,"Fusion reactor achieves net energy gain milestone paving way for commercial power plants.",Science,5
+154,"Artificial womb technology successfully gestates premature infants improving survival rates dramatically.",Science,5
+155,"Ancient DNA reveals unknown human species that interbred with modern human ancestors.",Science,5
+156,"Room-temperature superconductor verified by multiple laboratories promising revolutionary applications.",Science,5
+157,"Plastic-eating enzyme engineered to decompose ocean waste addressing pollution crisis effectively.",Science,5
+158,"Alzheimer's disease vaccine shows 80% effectiveness in preventing cognitive decline in trials.",Science,5
+159,"Quantum entanglement used for instant communication across continental distances achieving teleportation milestone.",Science,5
+160,"Lab-grown meat receives full FDA approval for commercial sale in supermarkets nationwide.",Science,5
+161,"Graphene-based processors achieve terahertz speeds making current silicon chips obsolete.",Technology,0
+162,"Holographic video calling becomes reality with new consumer-grade projection devices.",Technology,0
+163,"AI coding assistant writes better software than human programmers in benchmark tests.",Technology,0
+164,"Wireless power transmission demonstrated over 100 kilometers using microwave beam technology.",Technology,0
+165,"DNA data storage achieves one exabyte capacity in single gram of genetic material.",Technology,0
+166,"Smart contact lenses monitor glucose levels continuously revolutionizing diabetes management.",Technology,0
+167,"Flying cars receive regulatory approval for urban air mobility in major cities.",Technology,0
+168,"Haptic suits enable full-body virtual reality experiences with realistic touch feedback.",Technology,0
+169,"3D-printed organs successfully transplanted eliminating donor waiting list crisis.",Technology,0
+170,"Atmospheric carbon capture plants remove one million tons of CO2 annually.",Technology,0
+171,"Chess world champion defeated by teenage prodigy in historic match lasting 10 games.",Sports,1
+172,"Paralympic Games achieve record viewership as disability sports gain mainstream recognition.",Sports,1
+173,"Mixed martial arts fighter becomes first to hold titles in four weight classes.",Sports,1
+174,"College athletes receive full employment benefits following landmark labor ruling.",Sports,1
+175,"International cricket league launches with revolutionary format attracting global superstars.",Sports,1
+176,"Surfing robot competes alongside humans in professional competition demonstrating AI athleticism.",Sports,1
+177,"Soccer club wins treble for second consecutive season dominating European football completely.",Sports,1
+178,"Drone racing league surpasses traditional motorsports in youth viewership demographics.",Sports,1
+179,"Olympic Games add breaking and esports as permanent medal events modernizing competition.",Sports,1
+180,"Athlete activism leads to major policy changes in international sporting federations.",Sports,1
+181,"World government summit establishes framework for global pandemic preparedness and response.",Politics,2
+182,"Artificial intelligence regulation passed requiring transparency in algorithmic decision-making systems.",Politics,2
+183,"Space treaty updated to address commercial mining rights on asteroids and moon.",Politics,2
+184,"Privacy amendment added to constitution protecting digital rights of all citizens.",Politics,2
+185,"Carbon tax implementation reduces national emissions by 30% in first year.",Politics,2
+186,"Diplomatic breakthrough leads to denuclearization agreement with previously hostile nation.",Politics,2
+187,"Education funding equalized across districts ending decades of resource inequality.",Politics,2
+188,"Criminal justice reform eliminates cash bail system in federal courts nationwide.",Politics,2
+189,"Right to repair legislation forces manufacturers to provide parts and documentation.",Politics,2
+190,"Social media transparency act requires platforms to disclose algorithmic content promotion.",Politics,2
+191,"Artificial intelligence generates hit song indistinguishable from human-created music topping charts.",Entertainment,3
+192,"Theme park introduces fully immersive Star Wars experience with real-time story branching.",Entertainment,3
+193,"Streaming service experiments with interactive movies where viewers control plot decisions.",Entertainment,3
+194,"Deepfake technology used to bring deceased actors back to screen controversially.",Entertainment,3
+195,"K-pop group performs as holograms simultaneously in 50 cities worldwide setting record.",Entertainment,3
+196,"Independent film made entirely by AI wins major festival award sparking debate.",Entertainment,3
+197,"Virtual influencers surpass human celebrities in social media following and brand deals.",Entertainment,3
+198,"Audiobook industry surpasses physical book sales for first time in publishing history.",Entertainment,3
+199,"Concert venue uses biometric data to customize lighting and sound for each attendee.",Entertainment,3
+200,"Nostalgia-driven remake of classic 90s sitcom breaks streaming records across all platforms.",Entertainment,3
+201,"Central bank digital currencies launched by major economies replacing traditional cash systems.",Business,4
+202,"Gig economy workers receive full benefits following landmark employment classification ruling.",Business,4
+203,"Automation tax proposed to fund universal basic income as robots replace workers.",Business,4
+204,"Subscription economy reaches saturation point as consumers push back against recurring fees.",Business,4
+205,"Climate disclosure requirements force companies to report environmental impact transparently.",Business,4
+206,"Creator economy reaches trillion-dollar valuation as influencers become major economic force.",Business,4
+207,"Vertical farming industry disrupts traditional agriculture reducing food transportation costs.",Business,4
+208,"Insurance industry transforms with AI underwriting and personalized risk assessment models.",Business,4
+209,"Retail apocalypse reverses as experiential shopping drives return to physical stores.",Business,4
+210,"Global wealth tax implemented by G20 nations reducing inequality significantly worldwide.",Business,4
+211,"Consciousness uploaded to computer successfully preserving human mind digitally for first time.",Science,5
+212,"Woolly mammoth de-extinction project produces first living specimen using ancient DNA.",Science,5
+213,"Warp drive theory validated in laboratory experiment bending spacetime measurably.",Science,5
+214,"Universal flu vaccine provides lifetime immunity against all influenza strains.",Science,5
+215,"Telepathy device enables direct brain-to-brain communication between humans successfully.",Science,5
+216,"Dark matter particle finally detected and characterized after decades of searching.",Science,5
+217,"Regenerative medicine regrows human limbs using stem cell and bioelectric signaling.",Science,5
+218,"Earthquake prediction becomes reliable with 72-hour advance warning capability saving lives.",Science,5
+219,"Synthetic biology creates entirely new life form with custom-designed genetic code.",Science,5
+220,"Time crystal successfully created demonstrating new phase of matter with unique properties.",Science,5
+221,"Emotion AI detects mental health issues from smartphone usage patterns with 95% accuracy.",Technology,0
+222,"Solar panel efficiency breaks 50% barrier making renewable energy cheapest option everywhere.",Technology,0
+223,"Neural network achieves artificial general intelligence milestone passing comprehensive reasoning tests.",Technology,0
+224,"Biodegradable electronics decompose completely within months reducing e-waste crisis impact.",Technology,0
+225,"Personalized medicine platform creates custom treatments based on individual genetic profiles.",Technology,0
+226,"Underwater internet cables replaced by quantum satellite network improving global connectivity.",Technology,0
+227,"Smart dust sensors deployed globally monitoring environmental conditions in real-time.",Technology,0
+228,"Thought-controlled prosthetics restore full sensory feedback to amputees enabling natural movement.",Technology,0
+229,"Energy harvesting devices power smartphones indefinitely using body heat and movement.",Technology,0
+230,"Language translation earbuds achieve real-time conversation across all major world languages.",Technology,0
+231,"First openly transgender athlete wins Olympic gold inspiring global conversation about inclusion.",Sports,1
+232,"Climate-controlled stadium allows outdoor sports in extreme weather conditions year-round.",Sports,1
+233,"Biometric monitoring detects athlete injuries before they occur revolutionizing sports medicine.",Sports,1
+234,"Fantasy sports integrated with real games allowing fans to influence actual outcomes.",Sports,1
+235,"Robot referee system eliminates human error in officiating controversial calls perfectly.",Sports,1
+236,"Extreme altitude marathon completed on Mount Everest summit for first time.",Sports,1
+237,"Adaptive equipment advances enable athletes with disabilities to compete at elite levels.",Sports,1
+238,"Youth esports academy produces first generation of professional gamers with full scholarships.",Sports,1
+239,"Historic stadium converted to affordable housing addressing community needs creatively.",Sports,1
+240,"Sports betting legalization generates billions in tax revenue funding education programs.",Sports,1

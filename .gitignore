@@ -1,0 +1,105 @@
+# ================================================================================
+# Text Classification Dataset - Git Ignore
+# ================================================================================
+# Author: Molla Samser | Website: https://rskworld.in
+# Copyright (c) 2026 RSK World - All Rights Reserved
+# ================================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Models (large files)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.pth
+*.model
+
+# Logs
+logs/
+*.log
+
+# Data (optional - uncomment if needed)
+# data/csv/*.csv
+# data/json/*.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+
+# Test coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Distribution
+*.tar.gz
+*.zip
+# text-classification.zip  # Uncomment to ignore the distribution zip
+
+# Secrets
+.env.local
+.env.*.local
+secrets.json
+config.local.py
+

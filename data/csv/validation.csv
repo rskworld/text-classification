@@ -1,0 +1,40 @@
+# ================================================================================
+# Text Classification Dataset - Validation Data (CSV Format)
+# ================================================================================
+# Project: Text Classification Dataset
+# Author: Molla Samser | Designer & Tester: Rima Khatun
+# Website: https://rskworld.in | Email: help@rskworld.in
+# Copyright (c) 2026 RSK World - All Rights Reserved
+# ================================================================================
+id,text,category,label
+101,"Wearable technology market expands with new health monitoring devices approved for medical use.",Technology,0
+102,"Open source software community releases major update to popular development framework.",Technology,0
+103,"Digital payment systems see surge in adoption as cashless transactions become preferred method.",Technology,0
+104,"Mixed reality applications find new uses in industrial training and maintenance procedures.",Technology,0
+105,"Renewable energy technology advances make solar power more affordable than fossil fuels.",Technology,0
+106,"Swimming world record shattered by young athlete at international championship meet.",Sports,1
+107,"Golf tournament concludes with playoff drama as veterans battle rising stars.",Sports,1
+108,"Marathon runner achieves historic time breaking longstanding course record by minutes.",Sports,1
+109,"Hockey team completes remarkable playoff run to claim championship trophy.",Sports,1
+110,"Boxing match generates massive pay-per-view numbers setting new industry record.",Sports,1
+111,"Senate committee launches investigation into foreign election interference concerns.",Politics,2
+112,"Municipal bonds approved for major urban renewal project in downtown district.",Politics,2
+113,"Governor signs executive order addressing public safety and criminal justice reform.",Politics,2
+114,"Coalition government formed after weeks of negotiations following inconclusive election.",Politics,2
+115,"Diplomatic relations restored between nations after decades of tension and isolation.",Politics,2
+116,"Animation studio announces sequel to beloved franchise that defined generation.",Entertainment,3
+117,"Literary adaptation wins multiple awards during television critics ceremony.",Entertainment,3
+118,"Podcast phenomenon secures multi-platform deal worth reported nine figures.",Entertainment,3
+119,"Dance competition show returns with celebrity judges and updated format.",Entertainment,3
+120,"Theatre production transfers to West End after successful Broadway premiere.",Entertainment,3
+121,"Consumer confidence index rises as economic outlook improves among households.",Business,4
+122,"Manufacturing sector rebounds with strong orders and production increases.",Business,4
+123,"Commercial real estate market adapts to changing workplace dynamics post-pandemic.",Business,4
+124,"Small business formation reaches record levels as entrepreneurship flourishes.",Business,4
+125,"International shipping costs normalize after years of pandemic-related disruptions.",Business,4
+126,"Volcanic activity detected in region prompts scientific monitoring and evacuation planning.",Science,5
+127,"Renewable materials research yields biodegradable plastic alternative from agricultural waste.",Science,5
+128,"Sleep study reveals optimal duration for cognitive performance and health benefits.",Science,5
+129,"Earthquake prediction model shows promising accuracy in recent tremor forecasts.",Science,5
+130,"Arctic expedition discovers ancient artifacts preserved in melting permafrost.",Science,5
+

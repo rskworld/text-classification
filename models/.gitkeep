@@ -1,0 +1,11 @@
+# This directory stores trained models
+# Author: Molla Samser | Website: https://rskworld.in
+# Copyright (c) 2026 RSK World - All Rights Reserved
+#
+# Files stored here:
+# - tfidf_vectorizer.pkl (TF-IDF vectorizer)
+# - logistic_regression_model.pkl (Logistic Regression classifier)
+# - naive_bayes_model.pkl (Naive Bayes classifier)
+# - svm_model.pkl (Linear SVM classifier)
+# - bert_model/ (Fine-tuned BERT model directory)
+
